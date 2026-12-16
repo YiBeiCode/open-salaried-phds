@@ -1,6 +1,6 @@
 # Open Salaried & Fully Funded PhD Positions (Auto-Updated Daily)
 
-> **Last updated:** `2026-12-15 00:12 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
+> **Last updated:** `2026-12-16 01:49 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
 
 A daily-updated, verified directory of **salaried PhD employment contracts** and **fully funded international doctoral openings** across Europe, the UK, and Asia-Pacific.
 
@@ -10,12 +10,12 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 | Category | Live Open Count | Full Filterable Tracker |
 |---|---:|---|
-| European Salaried PhD Positions (Employment Contracts) | **289** | [Browse all 289 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
-| Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **125** | [Browse all 125 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
+| European Salaried PhD Positions (Employment Contracts) | **285** | [Browse all 285 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **123** | [Browse all 123 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
 | DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **65** | [Browse all 65 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
 | EU MSCA Doctoral Networks (Open to All Nationalities) | **67** | [Browse all 67 openings](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo) |
 | UK PhDs with International Tuition Waivers / Overseas Coverage | **78** | [Browse all 78 openings](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo) |
-| Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **70** | [Browse all 70 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
+| Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **69** | [Browse all 69 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
 | Rolling & Open-Until-Filled Funded PhDs (Apply Year-Round) | **109** | [Browse all 109 openings](https://www.phdfind.com/en/guides/rolling-fully-funded-phd-openings?utm_source=github&utm_medium=open_phds_repo) |
 
 ### Free Tools for PhD Applicants
@@ -27,11 +27,11 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 | Country | Open Salaried PhDs | With Disclosed Pay | Advertised Gross Pay Range |
 |---|---:|---:|---|
-| Norway | 79 | 73 | NOK 550,800–620,000/yr |
-| Netherlands | 35 | 32 | EUR 3,115–4,077/mo |
+| Norway | 78 | 73 | NOK 550,800–620,000/yr |
 | Switzerland | 34 | 5 | CHF 53,500–75,700/yr |
-| Sweden | 33 | 19 | SEK 33,000–39,500/mo |
-| France | 24 | 13 | EUR 2,300–3,305/mo |
+| Netherlands | 34 | 31 | EUR 3,115–4,077/mo |
+| Sweden | 32 | 18 | SEK 33,000–39,500/mo |
+| France | 23 | 12 | EUR 2,300–3,305/mo |
 | Germany | 21 | 7 | EUR 3,094–6,900/mo |
 | United Kingdom | 17 | 9 | GBP 21,805–31,441/yr |
 | Luxembourg | 11 | 4 | EUR 44,531/yr |
@@ -44,39 +44,26 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 ## European Salaried PhD Positions (Employment Contracts)
 
-Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 289 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 285 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
-| [Systems Engineering PhD \| Changeability and Affordability in Long-Lived Systems](https://www.phdfind.com/en/projects/3599?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway (USN), Kongsberg, Norway · Norway | NOK 550,800/year | `2026-12-15` |
-| [Systems Engineering PhD \| Early Integration in AI-Enabled Systems of Systems](https://www.phdfind.com/en/projects/3598?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway (USN), Kongsberg, Norway · Norway | NOK 550,800/year | `2026-12-15` |
-| [Climate Risk PhD \| Climate-Resilient Energy Systems](https://www.phdfind.com/en/projects/3595?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Oslo · Norway | NOK 550,800–595,000/year | `2026-12-15` |
-| [Energy Systems PhD \| Thermal Cycling of Compact Steam Cycles](https://www.phdfind.com/en/projects/3592?utm_source=github&utm_medium=open_phds_repo) 📄 | Norwegian University of Science and Technology (NTNU) · Norway | NOK 580,000/year | `2026-12-15` |
-| [Building Energy Control PhD \| Human-in-the-Loop Predictive Control and Energy Flexibility for Smart Buildings](https://www.phdfind.com/en/projects/3554?utm_source=github&utm_medium=open_phds_repo) 📄 | NTNU - Norwegian University of Science and Technology · Norway | NOK 580,000/year | `2026-12-15` |
-| [Systems Engineering PhD \| Competency Frameworks for Industry Learning](https://www.phdfind.com/en/projects/3463?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway (USN) · Norway | NOK 550,800/year | `2026-12-15` |
-| [Systems Engineering PhD \| AI Tools for Early Validation of Complex Systems](https://www.phdfind.com/en/projects/3462?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway · Norway | NOK 550,800/year | `2026-12-15` |
-| [Child Language Development PhD \| Understanding and Teaching Mathematical Word Problems](https://www.phdfind.com/en/projects/3452?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Groningen · Netherlands | EUR 3,204–4,051/month | `15 December 2026, 23:59 CET (22:59 UTC)` |
-| [Textile Chemistry PhD \| Forest-Residue Bio-Dye Research](https://www.phdfind.com/en/projects/3320?utm_source=github&utm_medium=open_phds_repo) 📄 | Aalto University · Finland | EUR 3,140/month | `2026-12-15` |
-| [Power Systems PhD \| Flexibility Markets and Distribution Grid Constraints](https://www.phdfind.com/en/projects/3313?utm_source=github&utm_medium=open_phds_repo) 📄 | NTNU Norwegian University of Science and Technology · Norway | NOK 580,000/year | `2026-12-15` |
-| [PhD in Power Electronics: Designing All-GaN Voltage Regulators for Space Applications](https://www.phdfind.com/en/projects/2581?utm_source=github&utm_medium=open_phds_repo) 📄 | Ghent University · Belgium | EUR 56,640/year | `2026-12-15` |
-| [PhD in Solid-State Batteries: Synthesising and Processing Electrolytes and Studying Material Interfaces](https://www.phdfind.com/en/projects/2580?utm_source=github&utm_medium=open_phds_repo) 📄 | Chalmers University of Technology · Sweden | SEK 35,725/month | `2026-12-15` |
+| [Exposome PhD \| Human Health and Environmental Risk](https://www.phdfind.com/en/projects/3688?utm_source=github&utm_medium=open_phds_repo) 📄 | Masaryk University · Czechia | CZK 30,000/month | `2026-12-16` |
+| [Molecular Virology PhD \| Coronavirus Replication Organelles and Peroxisomes](https://www.phdfind.com/en/projects/3356?utm_source=github&utm_medium=open_phds_repo) 📄 | Leiden University Medical Center (LUMC, employer) · Netherlands | EUR 3,217–4,077/month | `2026-12-16` |
+| [Youth Mental Health PhD \| Studying when and with whom young people share emotional difficulties](https://www.phdfind.com/en/projects/2954?utm_source=github&utm_medium=open_phds_repo) 📄 | Erasmus University Rotterdam · Netherlands | EUR 3,204–4,051/month | `2026-12-16` |
+| [Power Electronics PhD \| Intelligent Gate Drivers for Silicon Carbide Power Semiconductors](https://www.phdfind.com/en/projects/2895?utm_source=github&utm_medium=open_phds_repo) 📄 | Eindhoven University of Technology (TU/e) · Netherlands | EUR 3,204–4,051/month | `2026-12-16` |
 
 ## Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark)
 
-Tuition-free salaried doctoral contracts with statutory pension, healthcare, and paid leave. — **[View all 125 live openings →](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo)**
+Tuition-free salaried doctoral contracts with statutory pension, healthcare, and paid leave. — **[View all 123 live openings →](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
-| [Systems Engineering PhD \| Changeability and Affordability in Long-Lived Systems](https://www.phdfind.com/en/projects/3599?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway (USN), Kongsberg, Norway · Norway | NOK 550,800/year | `2026-12-15` |
-| [Systems Engineering PhD \| Early Integration in AI-Enabled Systems of Systems](https://www.phdfind.com/en/projects/3598?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway (USN), Kongsberg, Norway · Norway | NOK 550,800/year | `2026-12-15` |
-| [Climate Risk PhD \| Climate-Resilient Energy Systems](https://www.phdfind.com/en/projects/3595?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Oslo · Norway | NOK 550,800–595,000/year | `2026-12-15` |
-| [Energy Systems PhD \| Thermal Cycling of Compact Steam Cycles](https://www.phdfind.com/en/projects/3592?utm_source=github&utm_medium=open_phds_repo) 📄 | Norwegian University of Science and Technology (NTNU) · Norway | NOK 580,000/year | `2026-12-15` |
-| [Building Energy Control PhD \| Human-in-the-Loop Predictive Control and Energy Flexibility for Smart Buildings](https://www.phdfind.com/en/projects/3554?utm_source=github&utm_medium=open_phds_repo) 📄 | NTNU - Norwegian University of Science and Technology · Norway | NOK 580,000/year | `2026-12-15` |
-| [Systems Engineering PhD \| Competency Frameworks for Industry Learning](https://www.phdfind.com/en/projects/3463?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway (USN) · Norway | NOK 550,800/year | `2026-12-15` |
-| [Systems Engineering PhD \| AI Tools for Early Validation of Complex Systems](https://www.phdfind.com/en/projects/3462?utm_source=github&utm_medium=open_phds_repo) 📄 | University of South-Eastern Norway · Norway | NOK 550,800/year | `2026-12-15` |
-| [Textile Chemistry PhD \| Forest-Residue Bio-Dye Research](https://www.phdfind.com/en/projects/3320?utm_source=github&utm_medium=open_phds_repo) 📄 | Aalto University · Finland | EUR 3,140/month | `2026-12-15` |
-| [Power Systems PhD \| Flexibility Markets and Distribution Grid Constraints](https://www.phdfind.com/en/projects/3313?utm_source=github&utm_medium=open_phds_repo) 📄 | NTNU Norwegian University of Science and Technology · Norway | NOK 580,000/year | `2026-12-15` |
-| [PhD in Solid-State Batteries: Synthesising and Processing Electrolytes and Studying Material Interfaces](https://www.phdfind.com/en/projects/2580?utm_source=github&utm_medium=open_phds_repo) 📄 | Chalmers University of Technology · Sweden | SEK 35,725/month | `2026-12-15` |
+| [Urban Planning PhD \| Pedestrianisation, walkability and inclusive urban transformation](https://www.phdfind.com/en/projects/3950?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
+| [Urban Design PhD \| AI-generated streetscapes and VR pedestrian experience](https://www.phdfind.com/en/projects/3949?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
+| [Reproductive Biology PhD \| Sperm Non-Coding RNAs and Male Fertility Biomarkers](https://www.phdfind.com/en/projects/3548?utm_source=github&utm_medium=open_phds_repo) 📄 | UiT The Arctic University of Norway · Norway | NOK 580,000/year | `2026-12-20` |
+| [Neurovascular Biology PhD \| Brain Fibroblast Activation and CNS Injury](https://www.phdfind.com/en/projects/3657?utm_source=github&utm_medium=open_phds_repo) 📄 | Karolinska Institutet · Sweden | SEK 33,300/month | `2026-12-21` |
+| [Prehistoric Archaeology PhD \| Ochre and Rock Art in Northern Norway](https://www.phdfind.com/en/projects/3312?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Stavanger · Norway | NOK 580,000/year | `2026-12-23` |
 
 ## DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay)
 
@@ -101,7 +88,6 @@ Horizon Europe Marie Sklodowska-Curie Actions salaried PhD contracts with intern
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
-| [PhD in Power Electronics: Designing All-GaN Voltage Regulators for Space Applications](https://www.phdfind.com/en/projects/2581?utm_source=github&utm_medium=open_phds_repo) 📄 | Ghent University · Belgium | EUR 56,640/year | `2026-12-15` |
 | [Molecular Virology PhD \| Coronavirus Replication Organelles and Peroxisomes](https://www.phdfind.com/en/projects/3356?utm_source=github&utm_medium=open_phds_repo) 📄 | Leiden University Medical Center (LUMC, employer) · Netherlands | EUR 3,217–4,077/month | `2026-12-16` |
 | [Urban Planning PhD \| Pedestrianisation, walkability and inclusive urban transformation](https://www.phdfind.com/en/projects/3950?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
 | [Urban Design PhD \| AI-generated streetscapes and VR pedestrian experience](https://www.phdfind.com/en/projects/3949?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
@@ -111,6 +97,7 @@ Horizon Europe Marie Sklodowska-Curie Actions salaried PhD contracts with intern
 | [Medical Physics PhD \| Proton Minibeam Therapy and MRI Biomarkers for Brain Tumors (DC13)](https://www.phdfind.com/en/projects/3576?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Oslo · Norway | NOK 550,800–595,000/year | `2026-12-31` |
 | [Satellite Systems PhD \| LEO Constellation Resilience and Proximity Monitoring](https://www.phdfind.com/en/projects/3355?utm_source=github&utm_medium=open_phds_repo) 📄 | Delft University of Technology (TU Delft) · Netherlands | EUR 3,204–4,051/month | `31 December 2026, 23:59 CET (22:59 UTC)` |
 | [Medical Physics PhD \| MRI Response to Proton Minibeam Therapy in Glioblastoma](https://www.phdfind.com/en/projects/3291?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Oslo · Norway | NOK 550,800–595,000/year | `2026-12-31` |
+| [Manufacturing Engineering PhD \| Precision Finishing for Multi-Material Impellers](https://www.phdfind.com/en/projects/3290?utm_source=github&utm_medium=open_phds_repo) 📄 | Technical University of Denmark · Denmark | DKK 30,264.08/month | `4 January 2027, 23:59 CET (22:59 UTC)` |
 
 ## UK PhDs with International Tuition Waivers / Overseas Coverage
 
@@ -131,7 +118,7 @@ Open UK studentships explicitly covering overseas tuition fees or verified zero-
 
 ## Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand)
 
-English-taught funded PhDs with tax-free stipends and international tuition fee offsets. — **[View all 70 live openings →](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo)**
+English-taught funded PhDs with tax-free stipends and international tuition fee offsets. — **[View all 69 live openings →](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -142,9 +129,9 @@ English-taught funded PhDs with tax-free stipends and international tuition fee 
 | [Marine Biology PhD \| Harmful Algae and Coastal Biosecurity](https://www.phdfind.com/en/projects/3800?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Tasmania (UTAS) · Australia | AUD 34,315/year | `2027-01-15` |
 | [Hydrology and Flood Risk PhD \| Climate-Informed Scenario Sensitivity for Tasmania Emergency Management](https://www.phdfind.com/en/projects/3743?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Tasmania · Australia | AUD 34,315/year | `2027-01-15` |
 | [Chemical Engineering PhD \| Anion exchange membranes for durable CO₂ electrolysis](https://www.phdfind.com/en/projects/3725?utm_source=github&utm_medium=open_phds_repo) 📄 | The University of Queensland (UQ) · Australia | AUD 39,220/year | `2026-12-21` |
-| [Electrochemical Engineering PhD \| High-Current Hydrogen Interfaces](https://www.phdfind.com/en/projects/3720?utm_source=github&utm_medium=open_phds_repo) 📄 | The University of Queensland · Australia | AUD 39,220/year | `2026-12-15` |
 | [Glaciology PhD \| Antarctic Subglacial Radar Analysis and Machine Learning](https://www.phdfind.com/en/projects/3543?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Tasmania · Australia | AUD 34,315/year | `2027-01-15` |
 | [Glaciology PhD \| Automated Mapping of Antarctic Ice Layers and Basal Drivers](https://www.phdfind.com/en/projects/3542?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Tasmania · Australia | AUD 34,315/year | `2027-01-15` |
+| [Marine Geoscience PhD \| Gondwana Breakup Along Australia's Northwest Margin](https://www.phdfind.com/en/projects/3540?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Tasmania (UTAS) · Australia | AUD 34,315/year | `2027-01-15` |
 
 ## Rolling & Open-Until-Filled Funded PhDs (Apply Year-Round)
 
