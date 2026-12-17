@@ -1,6 +1,6 @@
 # Open Salaried & Fully Funded PhD Positions (Auto-Updated Daily)
 
-> **Last updated:** `2026-12-16 16:37 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
+> **Last updated:** `2026-12-17 12:14 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
 
 A daily-updated, verified directory of **salaried PhD employment contracts** and **fully funded international doctoral openings** across Europe, the UK, and Asia-Pacific.
 
@@ -10,12 +10,12 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 | Category | Live Open Count | Full Filterable Tracker |
 |---|---:|---|
-| European Salaried PhD Positions (Employment Contracts) | **288** | [Browse all 288 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| European Salaried PhD Positions (Employment Contracts) | **282** | [Browse all 282 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
 | Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **119** | [Browse all 119 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
-| DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **72** | [Browse all 72 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
-| EU MSCA Doctoral Networks (Open to All Nationalities) | **70** | [Browse all 70 openings](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo) |
+| DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **71** | [Browse all 71 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| EU MSCA Doctoral Networks (Open to All Nationalities) | **68** | [Browse all 68 openings](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo) |
 | UK PhDs with International Tuition Waivers / Overseas Coverage | **78** | [Browse all 78 openings](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo) |
-| Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **80** | [Browse all 80 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
+| Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **79** | [Browse all 79 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
 | Rolling & Open-Until-Filled Funded PhDs (Apply Year-Round) | **110** | [Browse all 110 openings](https://www.phdfind.com/en/guides/rolling-fully-funded-phd-openings?utm_source=github&utm_medium=open_phds_repo) |
 
 ### Free Tools for PhD Applicants
@@ -28,30 +28,25 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 | Country | Open Salaried PhDs | With Disclosed Pay | Advertised Gross Pay Range |
 |---|---:|---:|---|
 | Norway | 76 | 69 | NOK 550,800–620,000/yr |
-| Netherlands | 42 | 39 | EUR 3,115–4,077/mo |
+| Netherlands | 39 | 36 | EUR 3,115–4,077/mo |
 | Switzerland | 34 | 6 | CHF 53,500–75,700/yr |
 | Sweden | 31 | 17 | SEK 33,000–39,500/mo |
 | France | 26 | 14 | EUR 2,300–3,305/mo |
-| Germany | 19 | 7 | EUR 3,094–6,900/mo |
+| Germany | 18 | 6 | EUR 3,094–5,269/mo |
 | United Kingdom | 17 | 9 | GBP 21,805–31,441/yr |
 | Luxembourg | 11 | 4 | EUR 44,531/yr |
 | Denmark | 10 | 7 | DKK 30,264–36,877/mo |
 | Austria | 4 | 4 | EUR 1,888–3,836/mo |
-| Czechia | 4 | 3 | CZK 26,880–30,000/mo |
+| Czechia | 3 | 2 | CZK 26,880/mo |
 | Spain | 3 | 1 | EUR 35,800/yr |
 | Finland | 2 | 2 | EUR 2,470–2,700/mo |
 
 ## European Salaried PhD Positions (Employment Contracts)
 
-Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 288 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 282 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
-| [Exposome PhD \| Human Health and Environmental Risk](https://www.phdfind.com/en/projects/3688?utm_source=github&utm_medium=open_phds_repo) 📄 | Masaryk University · Czechia | CZK 30,000/month | `2026-12-16` |
-| [Molecular Virology PhD \| Coronavirus Replication Organelles and Peroxisomes](https://www.phdfind.com/en/projects/3356?utm_source=github&utm_medium=open_phds_repo) 📄 | Leiden University Medical Center (LUMC, employer) · Netherlands | EUR 3,217–4,077/month | `2026-12-16` |
-| [Youth Mental Health PhD \| Studying when and with whom young people share emotional difficulties](https://www.phdfind.com/en/projects/2954?utm_source=github&utm_medium=open_phds_repo) 📄 | Erasmus University Rotterdam · Netherlands | EUR 3,204–4,051/month | `2026-12-16` |
-| [Power Electronics PhD \| Intelligent Gate Drivers for Silicon Carbide Power Semiconductors](https://www.phdfind.com/en/projects/2895?utm_source=github&utm_medium=open_phds_repo) 📄 | Eindhoven University of Technology (TU/e) · Netherlands | EUR 3,204–4,051/month | `2026-12-16` |
-| [Research Associate / PhD Student / PostDoc in International Monetary Economics](https://www.phdfind.com/en/projects/2638?utm_source=github&utm_medium=open_phds_repo) 📄 | TUD Dresden University of Technology Faculty of Business and Economics, Chair of Economics, esp. International Monetary Economics · Germany | EUR 4,854.56–6,899.98/month | `2026-12-16` |
 | [Human Movement Science PhD \| Motor Imagery and Motor Learning in Sport and Activity](https://www.phdfind.com/en/projects/3437?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Bremen, Faculty 11 — Human and Health Sciences · Germany | EUR 28,556–40,588/year | `2026-12-18` |
 | [Social Ethics PhD \| Feminist Care and Aging Technologies](https://www.phdfind.com/en/projects/3908?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Graz · Austria | EUR 52,865.40/year | `2026-12-19` |
 | [Materials Science PhD \| In-Situ TEM Tracking of Atomic-Scale Perovskite–Metal Interface Dynamics](https://www.phdfind.com/en/projects/2957?utm_source=github&utm_medium=open_phds_repo) 📄 | AMOLF · Netherlands | EUR 3,115/month | `2026-12-19` |
@@ -59,6 +54,11 @@ Live gross salary ranges across European universities and research institutes (n
 | [Urban Design PhD \| AI-generated streetscapes and VR pedestrian experience](https://www.phdfind.com/en/projects/3949?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
 | [Reproductive Biology PhD \| Sperm Non-Coding RNAs and Male Fertility Biomarkers](https://www.phdfind.com/en/projects/3548?utm_source=github&utm_medium=open_phds_repo) 📄 | UiT The Arctic University of Norway · Norway | NOK 580,000/year | `2026-12-20` |
 | [Neuroscience PhD \| 3D MINFLUX analysis of axonal periodic cytoskeleton under force](https://www.phdfind.com/en/projects/3694?utm_source=github&utm_medium=open_phds_repo) 📄 | CNRS · France | EUR 2,300/month | `2026-12-21` |
+| [Single-Molecule Biophysics PhD \| Live Tracking of Type III CRISPR-Cas](https://www.phdfind.com/en/projects/3686?utm_source=github&utm_medium=open_phds_repo) 📄 | Wageningen University & Research · Netherlands | EUR 3,204/month | `21 December 2026, 22:59 UTC (22:59 UTC)` |
+| [Neurovascular Biology PhD \| Brain Fibroblast Activation and CNS Injury](https://www.phdfind.com/en/projects/3657?utm_source=github&utm_medium=open_phds_repo) 📄 | Karolinska Institutet · Sweden | SEK 33,300/month | `2026-12-21` |
+| [Linguistics PhD \| Interactional Linguistics, Pragmatics or Minority-Language Documentation](https://www.phdfind.com/en/projects/3357?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Innsbruck · Austria | EUR 1,888.10/month | `2026-12-21` |
+| [Prehistoric Archaeology PhD \| Ochre and Rock Art in Northern Norway](https://www.phdfind.com/en/projects/3312?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Stavanger · Norway | NOK 580,000/year | `2026-12-23` |
+| [Theoretical Physics PhD \| Gauge Theory Bootstrap for Strongly Coupled Quantum Field Theories](https://www.phdfind.com/en/projects/3756?utm_source=github&utm_medium=open_phds_repo) 📄 | CNRS / École normale supérieure (ENS-PSL) · France | EUR 2,300/month | `2026-12-25` |
 
 ## Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark)
 
@@ -79,11 +79,10 @@ Tuition-free salaried doctoral contracts with statutory pension, healthcare, and
 
 ## DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay)
 
-Open salaried positions across German, Swiss, and Austrian universities and institutes. — **[View all 72 live openings →](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Open salaried positions across German, Swiss, and Austrian universities and institutes. — **[View all 71 live openings →](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
-| [Research Associate / PhD Student / PostDoc in International Monetary Economics](https://www.phdfind.com/en/projects/2638?utm_source=github&utm_medium=open_phds_repo) 📄 | TUD Dresden University of Technology Faculty of Business and Economics, Chair of Economics, esp. International Monetary Economics · Germany | EUR 4,854.56–6,899.98/month | `2026-12-16` |
 | [Human Movement Science PhD \| Motor Imagery and Motor Learning in Sport and Activity](https://www.phdfind.com/en/projects/3437?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Bremen, Faculty 11 — Human and Health Sciences · Germany | EUR 28,556–40,588/year | `2026-12-18` |
 | [Social Ethics PhD \| Feminist Care and Aging Technologies](https://www.phdfind.com/en/projects/3908?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Graz · Austria | EUR 52,865.40/year | `2026-12-19` |
 | [Linguistics PhD \| Interactional Linguistics, Pragmatics or Minority-Language Documentation](https://www.phdfind.com/en/projects/3357?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Innsbruck · Austria | EUR 1,888.10/month | `2026-12-21` |
@@ -93,14 +92,14 @@ Open salaried positions across German, Swiss, and Austrian universities and inst
 | [Biotechnology PhD \| AI-Guided Gene Editor Design and Experimental Engineering](https://www.phdfind.com/en/projects/3757?utm_source=github&utm_medium=open_phds_repo) 📄 | ETH Zurich · Switzerland | CHF 53,500–73,100/year | `2027-01-15` |
 | [Machine Learning for Engineering Design PhD \| Open-Topic AI Research](https://www.phdfind.com/en/projects/3512?utm_source=github&utm_medium=open_phds_repo) 📄 | ETH Zurich · Switzerland | CHF 53,500/year | `2027-01-15` |
 | [Infection Immunology PhD \| Sex, Microbiota and L-Arginine in Cutaneous Leishmaniasis](https://www.phdfind.com/en/projects/3051?utm_source=github&utm_medium=open_phds_repo) 📄 | University Hospital Erlangen · Germany | EUR 3,155/month | `2027-01-15` |
+| [Doctoral Students for the DIW Graduate Center PhD Program in Economics](https://www.phdfind.com/en/projects/1931?utm_source=github&utm_medium=open_phds_repo) 📄 | German Institute for Economic Research (DIW Berlin) · Germany | EUR 1,650/month | `2027-01-15` |
 
 ## EU MSCA Doctoral Networks (Open to All Nationalities)
 
-Horizon Europe Marie Sklodowska-Curie Actions salaried PhD contracts with international mobility allowance. — **[View all 70 live openings →](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo)**
+Horizon Europe Marie Sklodowska-Curie Actions salaried PhD contracts with international mobility allowance. — **[View all 68 live openings →](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
-| [Molecular Virology PhD \| Coronavirus Replication Organelles and Peroxisomes](https://www.phdfind.com/en/projects/3356?utm_source=github&utm_medium=open_phds_repo) 📄 | Leiden University Medical Center (LUMC, employer) · Netherlands | EUR 3,217–4,077/month | `2026-12-16` |
 | [Urban Planning PhD \| Pedestrianisation, walkability and inclusive urban transformation](https://www.phdfind.com/en/projects/3950?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
 | [Urban Design PhD \| AI-generated streetscapes and VR pedestrian experience](https://www.phdfind.com/en/projects/3949?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Copenhagen · Denmark | DKK 31,850/month | `20 December 2026, 23:59 CET (22:59 UTC)` |
 | [Internet Resilience PhD \| 15 Distinct Doctoral Projects in Satellite, Networks and Cybersecurity](https://www.phdfind.com/en/projects/3738?utm_source=github&utm_medium=open_phds_repo) 📄 | RESILIOUS European Doctoral Network (TU Delft participates and coordinates recruitment) | EUR 3,204–4,051/month | `31 December 2026, 23:59 CET (22:59 UTC)` |
@@ -110,6 +109,7 @@ Horizon Europe Marie Sklodowska-Curie Actions salaried PhD contracts with intern
 | [Satellite Systems PhD \| LEO Constellation Resilience and Proximity Monitoring](https://www.phdfind.com/en/projects/3355?utm_source=github&utm_medium=open_phds_repo) 📄 | Delft University of Technology (TU Delft) · Netherlands | EUR 3,204–4,051/month | `31 December 2026, 23:59 CET (22:59 UTC)` |
 | [Medical Physics PhD \| MRI Response to Proton Minibeam Therapy in Glioblastoma](https://www.phdfind.com/en/projects/3291?utm_source=github&utm_medium=open_phds_repo) 📄 | University of Oslo · Norway | NOK 550,800–595,000/year | `2026-12-31` |
 | [Manufacturing Engineering PhD \| Precision Finishing for Multi-Material Impellers](https://www.phdfind.com/en/projects/3290?utm_source=github&utm_medium=open_phds_repo) 📄 | Technical University of Denmark · Denmark | DKK 30,264.08/month | `4 January 2027, 23:59 CET (22:59 UTC)` |
+| [Manufacturing Engineering PhD \| Abrasive Flow Polishing for Shrouded Impellers](https://www.phdfind.com/en/projects/3286?utm_source=github&utm_medium=open_phds_repo) 📄 | Technical University of Denmark · Denmark | DKK 30,264.08/month | `3 January 2027, 22:59 UTC` |
 
 ## UK PhDs with International Tuition Waivers / Overseas Coverage
 
@@ -130,7 +130,7 @@ Open UK studentships explicitly covering overseas tuition fees or verified zero-
 
 ## Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand)
 
-English-taught funded PhDs with tax-free stipends and international tuition fee offsets. — **[View all 80 live openings →](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo)**
+English-taught funded PhDs with tax-free stipends and international tuition fee offsets. — **[View all 79 live openings →](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
