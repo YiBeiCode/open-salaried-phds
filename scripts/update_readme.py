@@ -181,6 +181,14 @@ def render_readme() -> str:
             "",
             "- Raw normalized benchmark dataset (`12x`, Dutch `13.96x` CAO-NU, Austrian `14x` KV & UK waiver notes): [`benchmarks/europe_uk_funded_phd_benchmark_winter_2026_2027.csv`](benchmarks/europe_uk_funded_phd_benchmark_winter_2026_2027.csv)",
             "",
+            "## January 2027 Deadline Survival Handbooks (72 Verified Zero-Gap & Salaried PhDs — Clickable PDFs)",
+            "",
+            "Direct self-serve downloads (each volume contains 24 mutually deduplicated, verified open doctoral positions closing around January 2027, with clickable links to bilingual Deep Research Reports and official portals; UK `Home-only` tuition traps stripped out):",
+            "",
+            "- **Vol. 1 — AI, Quantum, Chips, Photonics & Robotics**: [Download PDF (`PhDFind-2027-01-Vol1-AI-Chip-Robotics.pdf`)](https://github.com/YiBeiCode/open-salaried-phds/raw/main/handbooks/PhDFind-2027-01-Vol1-AI-Chip-Robotics.pdf)",
+            "- **Vol. 2 — Remote Sensing, Energy Storage, Ecology & Urban Social Science**: [Download PDF (`PhDFind-2027-01-Vol2-Eco-Energy-Urban.pdf`)](https://github.com/YiBeiCode/open-salaried-phds/raw/main/handbooks/PhDFind-2027-01-Vol2-Eco-Energy-Urban.pdf)",
+            "- **Vol. 3 — UK Verified International Tuition-Covered Red List (Zero £20k Fee Gap)**: [Download PDF (`PhDFind-2027-01-Vol3-UK-Zero-Tuition-Gap.pdf`)](https://github.com/YiBeiCode/open-salaried-phds/raw/main/handbooks/PhDFind-2027-01-Vol3-UK-Zero-Tuition-Gap.pdf)",
+            "",
         ]
     )
 
