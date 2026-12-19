@@ -1,6 +1,6 @@
 # Open Salaried & Fully Funded PhD Positions (Auto-Updated Daily)
 
-> **Last updated:** `2026-12-19 11:22 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
+> **Last updated:** `2026-12-19 15:26 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
 
 A daily-updated, verified directory of **salaried PhD employment contracts** and **fully funded international doctoral openings** across Europe, the UK, and Asia-Pacific.
 
@@ -10,18 +10,25 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 | Category | Live Open Count | Full Filterable Tracker |
 |---|---:|---|
-| European Salaried PhD Positions (Employment Contracts) | **321** | [Browse all 321 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
-| Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **138** | [Browse all 138 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
-| DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **83** | [Browse all 83 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| European Salaried PhD Positions (Employment Contracts) | **317** | [Browse all 317 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **137** | [Browse all 137 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
+| DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **81** | [Browse all 81 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
 | EU MSCA Doctoral Networks (Open to All Nationalities) | **72** | [Browse all 72 openings](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo) |
-| UK PhDs with International Tuition Waivers / Overseas Coverage | **78** | [Browse all 78 openings](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo) |
-| Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **80** | [Browse all 80 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
+| UK PhDs with International Tuition Waivers / Overseas Coverage | **68** | [Browse all 68 openings](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo) |
+| Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **79** | [Browse all 79 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
 | Rolling & Open-Until-Filled Funded PhDs (Apply Year-Round) | **111** | [Browse all 111 openings](https://www.phdfind.com/en/guides/rolling-fully-funded-phd-openings?utm_source=github&utm_medium=open_phds_repo) |
 
 ### Free Tools for PhD Applicants
 - **Free AI CV-to-PhD Matcher**: Upload your CV PDF to rank matching open vacancies across all countries → [Match My CV Free](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo)
+- **Next 30 Days Funded PhD Deadline Calendar**: Live countdown of closing European, UK & APAC funded PhDs → [Open 30-Day Deadline Calendar](https://www.phdfind.com/en/guides/phd-deadlines-next-30-days?utm_source=github&utm_medium=open_repo)
 - **Exportable Application Tracker (CSV)**: Save shortlisted vacancies and export a structured CSV spreadsheet with deadlines & official URLs.
 - **Branded Deep Research Report PDFs**: Download offline supervisor/lab dossiers for any listed project.
+
+## Winter 2026/27 Post-Tax Stipend vs. Campus-City 1BR Rent Benchmark
+
+![What European & UK Funded PhDs Actually Leave You With After Tax & Rent (2026/27)](benchmarks/europe-phd-net-stipend-vs-rent-2027-oc.png)
+
+- Raw normalized benchmark dataset (`12x`, Dutch `13.96x` CAO-NU, Austrian `14x` KV & UK waiver notes): [`benchmarks/europe_uk_funded_phd_benchmark_winter_2026_2027.csv`](benchmarks/europe_uk_funded_phd_benchmark_winter_2026_2027.csv)
 
 ## Live European PhD Gross Salary Benchmarks (Advertised Open Positions)
 
@@ -30,12 +37,12 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 | Norway | 91 | 84 | NOK 550,800–620,000/yr |
 | Netherlands | 47 | 43 | EUR 3,115–4,077/mo |
 | Switzerland | 34 | 6 | CHF 53,500–75,700/yr |
-| Sweden | 34 | 18 | SEK 33,000–39,500/mo |
+| Sweden | 33 | 18 | SEK 33,000–39,500/mo |
 | France | 27 | 15 | EUR 2,300–3,305/mo |
-| Germany | 21 | 8 | EUR 2,300–5,269/mo |
+| Germany | 19 | 7 | EUR 2,300–5,269/mo |
 | United Kingdom | 19 | 10 | GBP 21,805–41,702/yr |
-| Luxembourg | 12 | 5 | EUR 44,531–46,090/yr |
 | Denmark | 11 | 7 | DKK 30,264–36,877/mo |
+| Luxembourg | 11 | 4 | EUR 44,531/yr |
 | Spain | 8 | 5 | EUR 19,767–35,800/yr |
 | Austria | 4 | 4 | EUR 1,888–3,836/mo |
 | Czechia | 3 | 2 | CZK 26,880/mo |
@@ -43,7 +50,7 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 ## European Salaried PhD Positions (Employment Contracts)
 
-Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 321 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 317 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -62,7 +69,7 @@ Live gross salary ranges across European universities and research institutes (n
 
 ## Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark)
 
-Tuition-free salaried doctoral contracts with statutory pension, healthcare, and paid leave. — **[View all 138 live openings →](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo)**
+Tuition-free salaried doctoral contracts with statutory pension, healthcare, and paid leave. — **[View all 137 live openings →](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -79,7 +86,7 @@ Tuition-free salaried doctoral contracts with statutory pension, healthcare, and
 
 ## DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay)
 
-Open salaried positions across German, Swiss, and Austrian universities and institutes. — **[View all 83 live openings →](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Open salaried positions across German, Swiss, and Austrian universities and institutes. — **[View all 81 live openings →](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -113,7 +120,7 @@ Horizon Europe Marie Sklodowska-Curie Actions salaried PhD contracts with intern
 
 ## UK PhDs with International Tuition Waivers / Overseas Coverage
 
-Open UK studentships explicitly covering overseas tuition fees or verified zero-gap waivers. — **[View all 78 live openings →](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo)**
+Open UK studentships explicitly covering overseas tuition fees or verified zero-gap waivers. — **[View all 68 live openings →](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -122,10 +129,15 @@ Open UK studentships explicitly covering overseas tuition fees or verified zero-
 | [PhD: Particle tracking of turbulence and entrainment in wind-turbine wakes](https://www.phdfind.com/en/projects/2687?utm_source=github&utm_medium=open_phds_repo) 📄 | Imperial College London · United Kingdom | Funding offered | `4 January 2027, 23:59 GMT (23:59 UTC)` |
 | [PhD: Designing structural power composites for energy storage and curved components](https://www.phdfind.com/en/projects/2686?utm_source=github&utm_medium=open_phds_repo) 📄 | Imperial College London · United Kingdom | Funding offered | `4 January 2027, 23:59 GMT (23:59 UTC)` |
 | [PhD: Using neural operators and generative models for faster multiphysics design](https://www.phdfind.com/en/projects/2685?utm_source=github&utm_medium=open_phds_repo) 📄 | Imperial College London · United Kingdom | Funding offered | `4 January 2027, 23:59 GMT (23:59 UTC)` |
+| [PhD: Real-time data assimilation to correct model bias in multiphysics flows](https://www.phdfind.com/en/projects/2684?utm_source=github&utm_medium=open_phds_repo) 📄 | Imperial College London · United Kingdom | Funding offered | `4 January 2027, 23:59 GMT (23:59 UTC)` |
+| [PhD: Wind-tunnel research on turbulence in medium-strain wakes](https://www.phdfind.com/en/projects/2683?utm_source=github&utm_medium=open_phds_repo) 📄 | Imperial College London · United Kingdom | Funding offered | `4 January 2027, 23:59 GMT (23:59 UTC)` |
+| [Aviation Cloud-Climate PhD: How Aircraft Wakes May Thin High Clouds](https://www.phdfind.com/en/projects/2676?utm_source=github&utm_medium=open_phds_repo) 📄 | Imperial College London · United Kingdom | Funding offered | `2027-01-04` |
+| [Blue Carbon PhD \| Scholarship for Coastal and Marine Research](https://www.phdfind.com/en/projects/3331?utm_source=github&utm_medium=open_phds_repo) 📄 | University of St Andrews · United Kingdom | Funding offered | `5 January 2027, 17:00 GMT (17:00 UTC)` |
+| [Biomaterials and Tissue Engineering PhD \| Human dECM Bioinks for 3D Bioprinted and Microfluidic Skin Models](https://www.phdfind.com/en/projects/3876?utm_source=github&utm_medium=open_phds_repo) 📄 | Queen Mary University of London · United Kingdom | Full funding | `2027-01-06` |
 
 ## Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand)
 
-English-taught funded PhDs with tax-free stipends and international tuition fee offsets. — **[View all 80 live openings →](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo)**
+English-taught funded PhDs with tax-free stipends and international tuition fee offsets. — **[View all 79 live openings →](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|

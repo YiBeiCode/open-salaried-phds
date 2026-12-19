@@ -171,8 +171,15 @@ def render_readme() -> str:
             "",
             "### Free Tools for PhD Applicants",
             "- **Free AI CV-to-PhD Matcher**: Upload your CV PDF to rank matching open vacancies across all countries → [Match My CV Free](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo)",
+            "- **Next 30 Days Funded PhD Deadline Calendar**: Live countdown of closing European, UK & APAC funded PhDs → [Open 30-Day Deadline Calendar](https://www.phdfind.com/en/guides/phd-deadlines-next-30-days?utm_source=github&utm_medium=open_repo)",
             "- **Exportable Application Tracker (CSV)**: Save shortlisted vacancies and export a structured CSV spreadsheet with deadlines & official URLs.",
             "- **Branded Deep Research Report PDFs**: Download offline supervisor/lab dossiers for any listed project.",
+            "",
+            "## Winter 2026/27 Post-Tax Stipend vs. Campus-City 1BR Rent Benchmark",
+            "",
+            "![What European & UK Funded PhDs Actually Leave You With After Tax & Rent (2026/27)](benchmarks/europe-phd-net-stipend-vs-rent-2027-oc.png)",
+            "",
+            "- Raw normalized benchmark dataset (`12x`, Dutch `13.96x` CAO-NU, Austrian `14x` KV & UK waiver notes): [`benchmarks/europe_uk_funded_phd_benchmark_winter_2026_2027.csv`](benchmarks/europe_uk_funded_phd_benchmark_winter_2026_2027.csv)",
             "",
         ]
     )
