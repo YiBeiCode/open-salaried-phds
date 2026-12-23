@@ -1,6 +1,6 @@
 # Open Salaried & Fully Funded PhD Positions (Auto-Updated Daily)
 
-> **Last updated:** `2026-12-22 13:20 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
+> **Last updated:** `2026-12-23 12:58 UTC` · Powered by [PhD Find](https://www.phdfind.com/en/?utm_source=github&utm_medium=open_phds_repo) (1,600+ verified open PhDs · 1,360+ bilingual Deep Research Reports · [Free CV-to-PhD Matching](https://www.phdfind.com/en/register?from=%2Fprofile%3Ftab%3Dmatching&utm_source=github&utm_medium=open_phds_repo))
 
 A daily-updated, verified directory of **salaried PhD employment contracts** and **fully funded international doctoral openings** across Europe, the UK, and Asia-Pacific.
 
@@ -10,9 +10,9 @@ Every listing links directly to an evidence-backed **Deep Research Report** (PI 
 
 | Category | Live Open Count | Full Filterable Tracker |
 |---|---:|---|
-| European Salaried PhD Positions (Employment Contracts) | **331** | [Browse all 331 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
-| Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **148** | [Browse all 148 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
-| DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **80** | [Browse all 80 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| European Salaried PhD Positions (Employment Contracts) | **329** | [Browse all 329 openings](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo) |
+| Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark) | **147** | [Browse all 147 openings](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo) |
+| DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay) | **79** | [Browse all 79 openings](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo) |
 | EU MSCA Doctoral Networks (Open to All Nationalities) | **68** | [Browse all 68 openings](https://www.phdfind.com/en/guides/msca-doctoral-networks-open-phds?utm_source=github&utm_medium=open_phds_repo) |
 | UK PhDs with International Tuition Waivers / Overseas Coverage | **68** | [Browse all 68 openings](https://www.phdfind.com/en/guides/uk-international-tuition-covered-open-phds?utm_source=github&utm_medium=open_phds_repo) |
 | Asia-Pacific Fully Funded PhDs (Australia, Singapore, Malaysia & New Zealand) | **80** | [Browse all 80 openings](https://www.phdfind.com/en/guides/asia-pacific-fully-funded-phds?utm_source=github&utm_medium=open_phds_repo) |
@@ -50,10 +50,10 @@ Direct self-serve downloads (each volume contains 24 mutually deduplicated, veri
 | Sweden | 44 | 26 | SEK 33,000–39,500/mo |
 | Switzerland | 35 | 6 | CHF 53,500–75,700/yr |
 | France | 26 | 14 | EUR 2,300–3,305/mo |
-| Germany | 19 | 7 | EUR 2,300–5,269/mo |
 | United Kingdom | 19 | 10 | GBP 21,805–41,702/yr |
+| Germany | 18 | 7 | EUR 2,300–5,269/mo |
 | Luxembourg | 11 | 4 | EUR 44,531/yr |
-| Denmark | 10 | 5 | DKK 30,264–36,877/mo |
+| Denmark | 9 | 5 | DKK 30,264–36,877/mo |
 | Spain | 8 | 5 | EUR 19,767–35,800/yr |
 | Czechia | 3 | 2 | CZK 26,880/mo |
 | Austria | 2 | 2 | EUR 2,832–3,836/mo |
@@ -61,7 +61,7 @@ Direct self-serve downloads (each volume contains 24 mutually deduplicated, veri
 
 ## European Salaried PhD Positions (Employment Contracts)
 
-Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 331 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Live gross salary ranges across European universities and research institutes (no tuition fees, full employment benefits). — **[View all 329 live openings →](https://www.phdfind.com/en/guides/europe-salaried-phd-live-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -80,7 +80,7 @@ Live gross salary ranges across European universities and research institutes (n
 
 ## Nordic Salaried PhDs (Norway, Sweden, Finland & Denmark)
 
-Tuition-free salaried doctoral contracts with statutory pension, healthcare, and paid leave. — **[View all 148 live openings →](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo)**
+Tuition-free salaried doctoral contracts with statutory pension, healthcare, and paid leave. — **[View all 147 live openings →](https://www.phdfind.com/en/guides/nordic-salaried-phd-positions?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Tuition-free salaried doctoral contracts with statutory pension, healthcare, and
 
 ## DACH Salaried PhDs (Germany TV-L E13, Switzerland ETH/EPFL & Austria 14-Month Pay)
 
-Open salaried positions across German, Swiss, and Austrian universities and institutes. — **[View all 80 live openings →](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo)**
+Open salaried positions across German, Swiss, and Austrian universities and institutes. — **[View all 79 live openings →](https://www.phdfind.com/en/guides/germany-switzerland-austria-phd-salaries?utm_source=github&utm_medium=open_phds_repo)**
 
 | Project | Institution & Country | Pay / Funding | Deadline |
 |---|---|---|---|
